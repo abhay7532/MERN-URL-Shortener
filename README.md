@@ -2,6 +2,8 @@
 
 A modern, high-performance URL shortener built with React, Express.js, and MongoDB. Perfect for portfolio projects with a beautiful UI and optimized backend.
 
+## Website link : https://tinylinker-cahw.onrender.com/
+
 ## ✨ Features
 
 - **Modern UI**: Glass morphism effects, gradient designs, and smooth animations
@@ -105,8 +107,8 @@ This project is perfect for portfolios because:
 
 ## 📝 License
 
-This project is open source and available under the MIT License.
+This project is open source and this is available under the MIT License.
 
 ---
 
-**Made  by Pavan Mekala**
+**Made  by Abhay Verma**
